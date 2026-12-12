@@ -1,5 +1,9 @@
 # ZEN PAN changelog
 
+## 1.2.0 (2026-12-12)
+- **Founders pass:** ACAS Founders can load their pass with **Founders pass...** in the footer (checked on your computer, nothing is sent anywhere). Founders get a gold FOUNDER chip that opens the Founders lounge, and a **GOLD** switch for a gold look on any skin. The sound, presets and your projects don't change.
+- **Something is hidden in this version.** "Breathe in, breathe out."
+
 ## 1.1.0 (2026-12-09)
 - **Skins:** 12 pan pictures, each with its own colour scheme. Click SKIN (top right); your choice is remembered. The default look is unchanged.
 - **Export FLOW to WAV and MIDI:** pick 1-16 bars, press RENDER, then drag the WAV or MIDI into your DAW (or Save as). Renders faster than real time at your project tempo and loops seamlessly.
